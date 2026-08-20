@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Lars Test";
+  src: url("./fonts/Lars-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lars Test Condensed";
+  src: url("./fonts/Lars-BoldCondensed.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
